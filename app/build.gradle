@@ -1,0 +1,13 @@
+plugins { id "com.android.application" }
+android {
+    namespace "br.edinei.escurecedor"
+    compileSdk 34
+    defaultConfig {
+        applicationId "br.edinei.escurecedor"
+        minSdk 23
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+    lint { abortOnError false }
+}
